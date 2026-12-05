@@ -6,9 +6,10 @@ import {
   Scripts,
   createRootRoute,
 } from "@tanstack/react-router";
-import type { ReactNode } from "react";
+import { useEffect, type ReactNode } from "react";
 import { ThemeProvider } from "next-themes";
 
+import { initPostHog } from "@/src/lib/posthog";
 import appCss from "@/src/styles/app.css?url";
 
 const description =
@@ -52,6 +53,10 @@ export const Route = createRootRoute({
 });
 
 function RootDocument({ children }: { children: ReactNode }) {
+  useEffect(() => {
+    initPostHog();
+  }, []);
+
   return (
     <html lang="en" suppressHydrationWarning>
       <head>
