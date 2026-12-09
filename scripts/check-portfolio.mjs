@@ -68,8 +68,8 @@ for (const id of ["work", "about", "contact"]) {
 for (const [host, image] of [
   ["statsconnect.app", "statsconnect"],
   ["volt-scanner.vercel.app", "volt"],
-  ["clashcrown.vercel.app", "clashcrown"],
-  ["brawlstatsio.vercel.app", "brawlstats"],
+  ["github.com/JuanQuenga/ClashCrown-Legacy", "clashcrown"],
+  ["github.com/JuanQuenga/BrawlStats-Legacy", "brawlstats"],
   ["hermans.vercel.app", "hermans"],
   ["multi-auto.vercel.app", "multi-auto"],
 ]) {

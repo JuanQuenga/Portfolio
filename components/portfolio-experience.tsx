@@ -32,7 +32,7 @@ const projects = [
     summary: "A closer look at the competition.",
     description:
       "A Clash Royale companion for player lookup, comparison, and game tools.",
-    href: "https://clashcrown.vercel.app/",
+    href: "https://github.com/JuanQuenga/ClashCrown-Legacy",
     image: "/screenshots/clashcrown.png",
     alt: "ClashCrown Clash Royale player lookup website",
     tone: "clash",
@@ -43,7 +43,7 @@ const projects = [
     summary: "Player data, without the digging.",
     description:
       "Brawl Stars profile lookup that makes player statistics easier to read.",
-    href: "https://brawlstatsio.vercel.app/",
+    href: "https://github.com/JuanQuenga/BrawlStats-Legacy",
     image: "/screenshots/brawlstats.png",
     alt: "BrawlStats website for Brawl Stars player statistics",
     tone: "brawl",
