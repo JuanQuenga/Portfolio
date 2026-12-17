@@ -9,7 +9,9 @@
     "dev": "vite dev",
     "deploy:vercel": "vercel build --prod --yes && node scripts/fix-vercel-output-routes.mjs && vercel deploy --prebuilt --prod --yes",
     "preview": "vite preview",
-    "start": "node .output/server/index.mjs"
+    "start": "node .output/server/index.mjs",
+    "build:cf": "NITRO_PRESET=cloudflare_module vite build && node cloudflare-build.mjs",
+    "deploy:cf": "pnpm dlx wrangler@4 deploy --keep-vars -c .output/server/cloudflare.json"
   },
   "dependencies": {
     "@emotion/is-prop-valid": "latest",

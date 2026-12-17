@@ -70,7 +70,7 @@ for (const [host, image] of [
   ["volt-scanner.vercel.app", "volt"],
   ["github.com/JuanQuenga/ClashCrown-Legacy", "clashcrown"],
   ["github.com/JuanQuenga/BrawlStats-Legacy", "brawlstats"],
-  ["hermans.vercel.app", "hermans"],
+  ["hermans.juanquenga.com", "hermans"],
   ["multi-auto.vercel.app", "multi-auto"],
 ]) {
   assert.ok(html.includes(`https://${host}`), `Missing project ${host}`);

@@ -54,7 +54,7 @@ const projects = [
     summary: "A neighborhood bakery, online.",
     description:
       "A storefront with the menu, hours, and location in easy reach on any screen.",
-    href: "https://hermans.vercel.app",
+    href: "https://hermans.juanquenga.com",
     image: "/screenshots/hermans.png",
     alt: "Herman's Modern Bakery storefront website",
     tone: "bakery",
